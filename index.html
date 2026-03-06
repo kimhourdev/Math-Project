@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ENCRYPTION AND DECRYPTION DEMO</title>
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Decoration -->
+  <div class="bg-decoration">
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+  </div>
+
+  <div class="container">
+
+    <!-- Header with Medieval Style -->
+    <div class="header">
+      <div class="header-decoration">
+        <div class="header-logo">
+          <img src="https://bongsrey.sgp1.digitaloceanspaces.com/library/973/images/5ef44c119ed83.png" alt="Logo">
+        </div>
+        <div class="header-title">
+          <h1>🔐 ENCRYPTION & DECRYPTION <span>DEMO</span></h1>
+          <div class="header-subtitle">
+            <p><i class="fas fa-scroll"></i> A Journey Through Classical and Modern Cryptography <i class="fas fa-scroll"></i></p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="header-info">
+        <div class="info-card">
+          <i class="fas fa-user-tie"></i>
+          <div>
+            <strong>Submitted to</strong>
+            <h3>Mr. LIM Seyha</h3>
+            <p>Mathematics Lecturer, Royal University of Phnom Penh</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fas fa-calendar-alt"></i>
+          <div>
+            <strong>Date</strong>
+            <h3>Friday 6, 2026</h3>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fas fa-id-card"></i>
+          <div>
+              <ul>
+                <li><strong style="color:rgb(50, 10, 136)">Member</strong></li>
+              </ul>
+                <h4>Mr. Phuen Phanith</h4>
+                <h4>Mr. Meng Kimhour</h4>
+                <h4>Mr. Thorn Puthona</h4>
+                <h4>Mr. Von Sovannarith</h4>
+                <h4>Mr. Ny Taingphengseng</h4>
+            <p> Class: ITE M4</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="header-description">
+        <p><i class="fas fa-quote-left"></i> This demonstration presents applications of number theory, including classical encryption-decryption methods and the RSA algorithm. <i class="fas fa-quote-right"></i></p>
+      </div>
+    </div>
+
+    <!-- Sidebar with Navigation -->
+    <div class="content-sidebar">
+      <div class="postit-note">
+        <div class="pin"></div>
+        <h4><i class="fas fa-list-ul"></i> Content</h4>
+        <ul>
+          <li class="nav-item"><a href="#caesar"><i class="fas fa-chevron-right"></i> I. Classical Cryptography</a>
+            <ul>
+              <li><a href="#caesar">1.1 Caesar Cipher</a></li>
+              <li><a href="#general-shift">1.2 General Shift Cipher</a></li>
+              <li><a href="#affine">1.3 Affine Cipher</a></li>
+              <li><a href="#transposition">1.4 Transposition Cipher</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="#rsa"><i class="fas fa-chevron-right"></i> II. RSA Cryptography</a>
+            <ul>
+              <li><a href="#rsa-keygen">2.1 Key Generation</a></li>
+              <li><a href="#rsa-encrypt">2.2 RSA Encryption</a></li>
+              <li><a href="#rsa-decrypt">2.3 RSA Decryption</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- I. Classical Cryptography -->
+      <section class="section" id="caesar">
+        <h2 class="section-title"><span class="section-number">I</span> Classical Cryptography</h2>
+
+        <!-- Caesar Cipher -->
+        <div class="subsection">
+          <h3 class="subsection-title"><span class="subsection-number">1.1</span> Caesar Cipher</h3>
+          
+          <div class="quote">
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p>"One of the earliest and most well-known forms of cryptography was developed by Emperor Julius Caesar. During times of war, he needed a way to send secret messages to his generals. His solution was simple but effective: shift each letter in the alphabet by three positions. For example, the letter A becomes D, B becomes E, and so on. This technique came to be known as the Caesar Cipher."</p>
+          </div>
+
+          <!-- Step-by-step calculation -->
+          <div class="calculation-box">
+            <h4><i class="fas fa-calculator"></i> Step-by-Step Calculation</h4>
+            
+            <div class="step">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <strong>Assign numbers to each letter:</strong>
+                <div class="alphabet-table">
+                  <div class="alphabet-row">
+                    <span>A=00</span> <span>B=01</span> <span>C=02</span> <span>D=03</span> <span>E=04</span> <span>F=05</span> <span>G=06</span> <span>H=07</span> <span>I=08</span> <span>J=09</span>
+                  </div>
+                  <div class="alphabet-row">
+                    <span>K=10</span> <span>L=11</span> <span>M=12</span> <span>N=13</span> <span>O=14</span> <span>P=15</span> <span>Q=16</span> <span>R=17</span> <span>S=18</span> <span>T=19</span>
+                  </div>
+                  <div class="alphabet-row">
+                    <span>U=20</span> <span>V=21</span> <span>W=22</span> <span>X=23</span> <span>Y=24</span> <span>Z=25</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <strong>Convert the plaintext into numbers:</strong>
+                <p>For example, if the plaintext is <span class="highlight-text">UNGSEREYSOPEA</span>, we convert each letter to its corresponding number:</p>
+                <div class="math-block">
+                  <code class="math-code">UNGSEREYSOPEA</code> → 
+                  <code class="math-code result-code">20 13 06 18 04 17 04 24 18 14 15 04 00</code>
+                </div>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <strong>Encrypt the numbers by adding 3 to each:</strong>
+                <div class="math-block">
+                  <code class="math-code">20 13 06 18 04 17 04 24 18 14 15 04 00</code><br>
+                  ↓ (add 3) ↓<br>
+                  <code class="math-code">23 16 09 21 07 20 07 27 21 17 18 07 03</code>
+                </div>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <strong>Take the result modulo 26:</strong>
+                <div class="math-block">
+                  <code class="math-code">23 16 09 21 07 20 07 27 21 17 18 07 03</code><br>
+                  ↓ (mod 26) ↓<br>
+                  <code class="math-code highlight">23 16 09 21 07 20 07 01 21 17 18 07 03</code>
+                </div>
+                <p class="note"><i class="fas fa-info-circle"></i> Note: 27 mod 26 = 01</p>
+              </div>
+            </div>
+
+            <div class="step">
+              <div class="step-number">5</div>
+              <div class="step-content">
+                <strong>Convert the numbers back to letters:</strong>
+                <div class="math-block">
+                  <code class="math-code">23 16 09 21 07 20 07 01 21 17 18 07 03</code> → 
+                  <code class="math-code result-code">X Q J V H U H B V R S H D</code>
+                </div>
+                <div class="final-result">
+                  <p><strong>So, the ciphertext of the message UNGSEREYSOPEA using Caesar cipher with shift k = 3 is:</strong></p>
+                  <div class="cipher-text">XQJVHUHBVRSHD</div>
+                  <p class="math-notation">E<sub>k=3</sub>(UNGSEREYSOPEA) = XQJVHUHBVRSHD</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Demo -->
+          <div class="demo-card">
+            <div class="demo-header">
+              <i class="fas fa-flask"></i>
+              <h4>Caesar Cipher Interactive Demo</h4>
+            </div>
+            <div class="demo-body">
+              <div class="input-group">
+                <label for="caesarTxt"><i class="fas fa-font"></i> Enter your text:</label>
+                <input type="text" id="caesarTxt" class="input-field" placeholder="e.g., UNGSEREYSOPEA" value="UNGSEREYSOPEA">
+              </div>
+              <div class="shift-indicator">
+                <span>Shift = 3 (fixed)</span>
+                <i class="fas fa-arrow-right"></i>
+              </div>
+              <div class="button-group">
+                <button class="btn btn-encrypt" onclick="caesarEncrypt()">
+                  <i class="fas fa-lock"></i> Encrypt
+                </button>
+                <button class="btn btn-decrypt" onclick="caesarDecrypt()">
+                  <i class="fas fa-unlock"></i> Decrypt
+                </button>
+              </div>
+              <div class="result-box">
+                <div class="result-label">RESULT:</div>
+                <div class="result-value" id="caesarRes">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- General Shift Cipher -->
+        <div class="subsection" id="general-shift">
+          <h3 class="subsection-title"><span class="subsection-number">1.2</span> General Shift Cipher</h3>
+          
+          <div class="quote">
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p>"The General Shift Cipher is a more advanced version of the Caesar Cipher. Instead of a fixed shift of three positions, it allows for any integer value as the shift. This means that you can choose any number to shift the letters in the alphabet, making it more versatile and secure."</p>
+          </div>
+
+          <div class="demo-card">
+            <div class="demo-header">
+              <i class="fas fa-sliders-h"></i>
+              <h4>General Shift Cipher Demo</h4>
+            </div>
+            <div class="demo-body">
+              <div class="input-group">
+                <label for="gshiftTxt"><i class="fas fa-font"></i> Enter your text:</label>
+                <input type="text" id="gshiftTxt" class="input-field" placeholder="e.g., SURRENDER NOW" value="SURRENDER NOW">
+              </div>
+              <div class="input-group">
+                <label for="gshiftKey"><i class="fas fa-key"></i> Enter shift value (k):</label>
+                <input type="number" id="gshiftKey" class="input-field" value="3" min="0" max="25">
+              </div>
+              <div class="button-group">
+                <button class="btn btn-encrypt" onclick="generalShiftEncrypt()">
+                  <i class="fas fa-lock"></i> Encrypt
+                </button>
+                <button class="btn btn-decrypt" onclick="generalShiftDecrypt()">
+                  <i class="fas fa-unlock"></i> Decrypt
+                </button>
+              </div>
+              <div class="result-box">
+                <div class="result-label">RESULT:</div>
+                <div class="result-value" id="gshiftRes">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Affine Cipher -->
+        <div class="subsection" id="affine">
+          <h3 class="subsection-title"><span class="subsection-number">1.3</span> Affine Cipher</h3>
+          
+          <div class="quote">
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p>"The Affine Cipher is a type of monoalphabetic substitution cipher that combines a multiplication and addition operation. Each letter is encrypted using the formula: E(x) = (ax + b) mod 26, where a and b are keys, and a must be coprime with 26 to ensure decryptability."</p>
+          </div>
+
+          <div class="demo-card">
+            <div class="demo-header">
+              <i class="fas fa-times"></i>
+              <h4>Affine Cipher Demo</h4>
+            </div>
+            <div class="demo-body">
+              <div class="input-group">
+                <label for="affineTxt"><i class="fas fa-font"></i> Enter your text:</label>
+                <input type="text" id="affineTxt" class="input-field" placeholder="e.g., UNGSEREYSOPEA" value="UNGSEREYSOPEA">
+              </div>
+              <div class="input-row">
+                <div class="input-group half">
+                  <label for="affA">Multiplier (a):</label>
+                  <input type="number" id="affA" class="input-field" value="5" min="1" max="25">
+                </div>
+                <div class="input-group half">
+                  <label for="affB">Shift (b):</label>
+                  <input type="number" id="affB" class="input-field" value="8" min="0" max="25">
+                </div>
+              </div>
+              <div class="button-group">
+                <button class="btn btn-encrypt" onclick="affineEncrypt()">
+                  <i class="fas fa-lock"></i> Encrypt
+                </button>
+                <button class="btn btn-decrypt" onclick="affineDecrypt()">
+                  <i class="fas fa-unlock"></i> Decrypt
+                </button>
+              </div>
+              <div class="result-box">
+                <div class="result-label">RESULT:</div>
+                <div class="result-value" id="affineRes">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Transposition Cipher -->
+        <div class="subsection" id="transposition">
+          <h3 class="subsection-title"><span class="subsection-number">1.4</span> Transposition Cipher</h3>
+          
+          <div class="quote">
+            <i class="fas fa-quote-left quote-icon"></i>
+            <p>"In the fascinating world of cryptography, transposition ciphers stand out as one of the oldest and simplest forms of encryption. Rather than changing the actual letters or symbols (as substitution ciphers do), transposition ciphers rearrange the positions of the characters according to a specific system, creating a ciphertext that hides the original message."</p>
+          </div>
+
+          <div class="video-container">
+            <h4><i class="fas fa-video"></i> Transposition Cipher Demo Video</h4>
+            <div class="video-wrapper">
+              <iframe 
+                src="https://www.youtube.com/embed/bcyUJK1BvHw" 
+                title="Transposition Cipher Grid Example" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+
+          <div class="demo-card">
+            <div class="demo-header">
+              <i class="fas fa-arrows-alt-h"></i>
+              <h4>Transposition Cipher Demo (Simple Reverse)</h4>
+            </div>
+            <div class="demo-body">
+              <div class="input-group">
+                <label for="transTxt"><i class="fas fa-font"></i> Enter your text:</label>
+                <input type="text" id="transTxt" class="input-field" placeholder="e.g., TRANSPOSITION" value="TRANSPOSITION">
+              </div>
+              <div class="button-group">
+                <button class="btn btn-encrypt" onclick="transpositionEncrypt()">
+                  <i class="fas fa-random"></i> Encrypt/Decrypt (Reverse)
+                </button>
+              </div>
+              <div class="result-box">
+                <div class="result-label">RESULT:</div>
+                <div class="result-value" id="transRes">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- II. RSA Cryptography -->
+      <section class="section" id="rsa">
+        <h2 class="section-title"><span class="section-number">II</span> RSA Cryptography</h2>
+        
+        <div class="quote">
+          <i class="fas fa-quote-left quote-icon"></i>
+          <p>"RSA (Rivest-Shamir-Adleman) is a widely used asymmetric encryption algorithm that relies on the mathematical properties of prime numbers. It was invented in 1977 by Ron Rivest, Adi Shamir, and Leonard Adleman. RSA is based on the difficulty of factoring large composite numbers into their prime factors."</p>
+        </div>
+
+        <!-- RSA Key Generation -->
+        <div class="subsection" id="rsa-keygen">
+          <h3 class="subsection-title"><span class="subsection-number">2.1</span> RSA Key Generation</h3>
+          
+          <div class="demo-card">
+            <div class="demo-header">
+              <i class="fas fa-key"></i>
+              <h4>RSA Key Generation Demo</h4>
+            </div>
+            <div class="demo-body">
+              <div class="input-row">
+                <div class="input-group half">
+                  <label for="rsaP">Prime p:</label>
+                  <input type="number" id="rsaP" class="input-field" value="61">
+                </div>
+                <div class="input-group half">
+                  <label for="rsaQ">Prime q:</label>
+                  <input type="number" id="rsaQ" class="input-field" value="53">
+                </div>
+              </div>
+              <div class="button-group">
+                <button class="btn btn-primary" onclick="rsaGenerate()">
+                  <i class="fas fa-cogs"></i> Generate Keys
+                </button>
+              </div>
+              <div class="result-box">
+                <div class="result-label">RESULT:</div>
+                <div class="result-value" id="rsaKeyRes">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- RSA Encryption -->
+        <div class="subsection" id="rsa-encrypt">
+          <h3 class="subsection-title"><span class="subsection-number">2.2</span> RSA Encryption</h3>
+          
+          <div class="demo-card">
+            <div class="demo-header">
+              <i class="fas fa-lock"></i>
+              <h4>RSA Encryption Demo</h4>
+            </div>
+            <div class="demo-body">
+              <div class="input-group">
+                <label for="rsaEncTxt"><i class="fas fa-font"></i> Enter your text:</label>
+                <input type="text" id="rsaEncTxt" class="input-field" placeholder="e.g., HELLO" value="HELLO">
+              </div>
+              <div class="input-row">
+                <div class="input-group half">
+                  <label for="rsaE">Public key e:</label>
+                  <input type="number" id="rsaE" class="input-field" value="7">
+                </div>
+                <div class="input-group half">
+                  <label for="rsaN">Modulus n:</label>
+                  <input type="number" id="rsaN" class="input-field" value="3233">
+                </div>
+              </div>
+              <div class="button-group">
+                <button class="btn btn-encrypt" onclick="rsaToyEncrypt()">
+                  <i class="fas fa-lock"></i> Encrypt
+                </button>
+              </div>
+              <div class="result-box">
+                <div class="result-label">CIPHERTEXT:</div>
+                <div class="result-value" id="rsaEncRes">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- RSA Decryption -->
+        <div class="subsection" id="rsa-decrypt">
+          <h3 class="subsection-title"><span class="subsection-number">2.3</span> RSA Decryption</h3>
+          
+          <div class="demo-card">
+            <div class="demo-header">
+              <i class="fas fa-unlock"></i>
+              <h4>RSA Decryption Demo</h4>
+            </div>
+            <div class="demo-body">
+              <div class="input-group">
+                <label for="rsaDecTxt"><i class="fas fa-hashtag"></i> Ciphertext (space-separated):</label>
+                <input type="text" id="rsaDecTxt" class="input-field" placeholder="e.g., 2790 1115 1115 2455 2559">
+              </div>
+              <div class="input-row">
+                <div class="input-group half">
+                  <label for="rsaD">Private key d:</label>
+                  <input type="number" id="rsaD" class="input-field" value="1783">
+                </div>
+                <div class="input-group half">
+                  <label for="rsaDecN">Modulus n:</label>
+                  <input type="number" id="rsaDecN" class="input-field" value="3233">
+                </div>
+              </div>
+              <div class="button-group">
+                <button class="btn btn-decrypt" onclick="rsaToyDecrypt()">
+                  <i class="fas fa-unlock"></i> Decrypt
+                </button>
+              </div>
+              <div class="result-box">
+                <div class="result-label">PLAINTEXT:</div>
+                <div class="result-value" id="rsaDecRes">—</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p><i class="fas fa-copyright"></i> ITE M4 YEAR 2</p>
+        <p>ROYAL UNIVERSITY OF PHNOMPENH - INFORMATION TECHNOLOGY ENGENNERING</p>
+        <div class="footer-links">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
